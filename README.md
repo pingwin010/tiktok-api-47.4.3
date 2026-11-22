@@ -6,7 +6,6 @@ tiktok api 47.4.3, upload, login, register, likes, views, followers, download, v
 ## Contact Telegram @pingwin010
 
 https://t.me/pingwin010
-
 # TikTok Private API
 # Tiktok (Source Code)
 * Private API
